@@ -27,6 +27,7 @@ function renderQuestion() {
   $("progress-fill").style.width = `${percent}%`;
   $("question-category").textContent = question.category;
   $("question-text").textContent = question.text;
+  $("question-joke").textContent = question.chiste || "";
 
   $("answers-container").innerHTML = "";
   question.answers.forEach((answer, index) => {

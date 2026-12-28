@@ -151,3 +151,6 @@ hr { height: 3px; margin: 25px 0; border: 0; background: #d0b0dd; }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
+
+#question-joke { margin: -15px 0 20px; font-size: 13px; font-style: italic; }
+#question-joke:empty { display: none; }
